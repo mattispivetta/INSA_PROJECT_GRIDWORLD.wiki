@@ -18,7 +18,7 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | Je veux… | Page |
 | --- | --- |
 | **Savoir comment travailler sur ma branche et faire une PR** | **[[Git et branches]]** |
-| Comprendre une issue précise (S0 à S4) | [[Issues]] |
+| Comprendre une issue précise (S0 à S4, S5 à venir) | [[Issues]] |
 | Installer le projet sur mon PC | [[Installation]] |
 | Jouer (terminal, Pygame, navigateur) | [[Jouer]] |
 | Comprendre comment le code est organisé | [[Architecture]] |
@@ -36,7 +36,8 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | S1 | Tests automatisés (pytest) | ✅ |
 | S2 | API HTTP, rendu navigateur, sphinx | ✅ |
 | S3 | CI GitHub, cartes vérifiées, Ruff, livraison | ✅ sauf la protection des branches (S3-05, à activer par l'admin) |
-| S4 | Ennemis, étoile, invincibilité | 🚧 kit commun installé, contributions en cours |
+| S4 | Ennemis, étoile, invincibilité | 🚧 S4-01 fusionné, S4-02 fait, S4-03 commencé |
+| S5 | Stratégie : faire varier le comportement de robots | 📅 prévue ([[S5]]) |
 
 ## Liens utiles
 
