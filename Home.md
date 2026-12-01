@@ -18,7 +18,7 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | Je veux… | Page |
 | --- | --- |
 | **Savoir comment travailler sur ma branche et faire une PR** | **[[Git et branches]]** |
-| Comprendre une issue précise (S0 à S3) | [[Issues]] |
+| Comprendre une issue précise (S0 à S4) | [[Issues]] |
 | Installer le projet sur mon PC | [[Installation]] |
 | Jouer (terminal, Pygame, navigateur) | [[Jouer]] |
 | Comprendre comment le code est organisé | [[Architecture]] |

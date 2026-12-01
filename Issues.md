@@ -2,7 +2,7 @@
 
 Chaque page explique une issue : **l'objectif en clair, les fichiers, ce qui est fait
 dans le dépôt, comment le vérifier et les pièges**. Les énoncés complets sont dans
-l'onglet *Issues* du dépôt. Pour S4, voir la page de synthèse [[S4]].
+l'onglet *Issues* du dépôt.
 
 ## S0 — Premier jeu MVC
 
@@ -43,4 +43,16 @@ l'onglet *Issues* du dépôt. Pour S4, voir la page de synthèse [[S4]].
 | [[S3-05]] | Exiger une CI verte et une approbation | ❌ à activer par l'admin |
 | [[S3-06]] | Livrer une archive du commit vérifié | ✅ code, 🔶 première livraison |
 
-Légende : ✅ terminé · 🔶 reste une étape sur GitHub · ❌ pas fait
+## S4 — Héritage et protocoles (en cours)
+
+Pages à compléter au fur et à mesure des PR. Vue d'ensemble : [[S4]].
+
+| Issue | Sujet | État |
+| --- | --- | --- |
+| [[S4-01]] | Partager le code des ennemis par héritage | 🚧 en cours |
+| [[S4-02]] | Étoile et invincibilité temporaire | ❌ |
+| [[S4-03]] | Créer les acteurs depuis la carte | ❌ |
+| [[S4-04]] | Tours et rencontres | ❌ |
+| [[S4-05]] | Intégrer les acteurs au jeu | ❌ après S4-01 à S4-04 |
+
+Légende : ✅ terminé · 🔶 reste une étape sur GitHub · 🚧 en cours · ❌ pas fait
