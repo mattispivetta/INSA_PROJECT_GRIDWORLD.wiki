@@ -42,6 +42,21 @@ Tout passe par une branche personnelle, puis par une Pull Request (PR).
 Le prénom dit **à qui** est la branche : on ne pousse jamais sur la branche d'un
 camarade sans lui demander.
 
+> 🤖 **Vérification automatique** : à chaque push, le workflow *Branch name* contrôle le
+> nom de la branche (minuscules, chiffres et tirets, `prénom/issue-sujet`). Un nom non
+> conforme donne une **croix rouge** dans l'onglet *Actions*, avec un lien vers cette
+> page et les commandes pour renommer la branche :
+>
+> ```sh
+> git branch -m prenom/issue-sujet
+> git push -u origin prenom/issue-sujet
+> git push origin --delete ancien-nom
+> ```
+>
+> Le push n'est pas bloqué : renommez la branche avant d'ouvrir une PR. La vérification
+> s'applique aux branches créées depuis `contribution` une fois le fichier
+> `.github/workflows/branch-name.yml` fusionné dans `contribution`.
+
 ## 3. Le cycle complet d'une contribution
 
 ### a. Partir d'une base à jour
