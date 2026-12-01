@@ -10,6 +10,8 @@
 | `uv sync --locked` échoue | `pyproject.toml` et `uv.lock` ne correspondent plus | `uv lock`, puis commiter les deux fichiers |
 | Le terminal semble ignorer une touche | l'entrée attend **Entrée** | taper la touche puis Entrée |
 | `fatal: 'origin/…' does not appear to be a git repository` | erreur de syntaxe Git | `git push origin nom-de-branche` |
+| « l'exécution de scripts est désactivée sur ce système » | Windows bloque les scripts `.ps1` | utiliser `.\test` (fichier `test.cmd`), qui n'est pas concerné |
+| `.\test` : « n'est pas reconnu » | `test.cmd` absent de votre branche, ou terminal hors du dépôt | `git pull` sur `contribution`, ou `uv run python -m pytest -q` |
 | `LevelError` au lancement | carte invalide (largeur, symbole, départ ou sortie) | lire le message et corriger le JSON |
 
 Pour recharger le PATH dans un terminal PowerShell déjà ouvert, après avoir installé Node.js :

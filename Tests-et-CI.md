@@ -8,6 +8,25 @@ uv run ruff check gridworld tests
 uv run python -m pytest -q
 ```
 
+### Raccourci Windows : `test`
+
+À la racine du dépôt, le fichier `test.cmd` lance la même commande que
+`uv run python -m pytest -q` :
+
+```powershell
+.\test                               # toute la suite (dans PowerShell)
+.\test tests\test_s4_enemies.py      # un seul fichier
+.\test -k horizontal                 # les tests dont le nom contient « horizontal »
+```
+
+Dans l'invite de commandes `cmd`, tapez simplement `test`. Les arguments sont transmis à
+pytest, et la commande marche depuis n'importe quel dossier.
+
+> Pourquoi un `.cmd` et pas un `.ps1` ? Par défaut, Windows interdit l'exécution des
+> scripts PowerShell (« l'exécution de scripts est désactivée sur ce système ») ; un
+> fichier `.cmd` fonctionne sans changer ce réglage de sécurité. Sur macOS ou Linux,
+> utilisez directement `uv run python -m pytest -q`.
+
 | Outil | Ce qu'il vérifie |
 | --- | --- |
 | **pytest** | les règles du jeu, en exécutant des scénarios (mouvements, victoire, API, sphinx, cartes) |
