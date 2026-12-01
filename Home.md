@@ -5,17 +5,25 @@ le joueur traverse une carte, évite les murs et atteint la sortie. Le **même m
 se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 **sphinx** peut garder la sortie avec une énigme générée par un LLM.
 
+> ## ⚠️ Avant de modifier le code : [[Git et branches]]
+>
+> - On ne commite **jamais** directement sur `master` ni sur `contribution`.
+> - Chacun travaille sur **sa propre branche** `prénom/issue-sujet`, créée depuis
+>   `contribution` à jour.
+> - Le travail rejoint `contribution` **uniquement par Pull Request**, avec une CI verte
+>   et l'approbation d'un camarade.
+
 ## Par où commencer
 
 | Je veux… | Page |
 | --- | --- |
+| **Savoir comment travailler sur ma branche et faire une PR** | **[[Git et branches]]** |
 | Installer le projet sur mon PC | [[Installation]] |
 | Jouer (terminal, Pygame, navigateur) | [[Jouer]] |
 | Comprendre comment le code est organisé | [[Architecture]] |
 | Comprendre le sphinx et le LLM | [[Sphinx]] |
 | Lancer les tests et comprendre la CI | [[Tests et CI]] |
 | Récupérer une version livrée | [[Livraison]] |
-| Savoir sur quelle branche travailler | [[Git et branches]] |
 | Travailler sur S4 (ennemis, étoile) | [[S4]] |
 | Une commande ne marche pas | [[Dépannage]] |
 
