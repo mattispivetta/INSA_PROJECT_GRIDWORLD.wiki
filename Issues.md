@@ -49,7 +49,7 @@ Pages à compléter au fur et à mesure des PR. Vue d'ensemble : [[S4]].
 
 | Issue | Sujet | État |
 | --- | --- | --- |
-| [[S4-01]] | Partager le code des ennemis par héritage | 🚧 code fait, constructeur du poursuivant et tests à finir |
+| [[S4-01]] | Partager le code des ennemis par héritage | ✅ code et tests, relecture à faire |
 | [[S4-02]] | Étoile et invincibilité temporaire | ❌ |
 | [[S4-03]] | Créer les acteurs depuis la carte | ❌ |
 | [[S4-04]] | Tours et rencontres | ❌ |
