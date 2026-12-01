@@ -1,1 +1,40 @@
-Welcome to the INSA_PROJECT_GRIDWORLD wiki!
+# Gridworld — wiki du groupe
+
+Un petit jeu en Python, construit pendant le cours *Outils numériques* de l'INSA :
+le joueur traverse une carte, évite les murs et atteint la sortie. Le **même moteur**
+se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
+**sphinx** peut garder la sortie avec une énigme générée par un LLM.
+
+## Par où commencer
+
+| Je veux… | Page |
+| --- | --- |
+| Installer le projet sur mon PC | [[Installation]] |
+| Jouer (terminal, Pygame, navigateur) | [[Jouer]] |
+| Comprendre comment le code est organisé | [[Architecture]] |
+| Comprendre le sphinx et le LLM | [[Sphinx]] |
+| Lancer les tests et comprendre la CI | [[Tests et CI]] |
+| Récupérer une version livrée | [[Livraison]] |
+| Savoir sur quelle branche travailler | [[Git et branches]] |
+| Travailler sur S4 (ennemis, étoile) | [[S4]] |
+| Une commande ne marche pas | [[Dépannage]] |
+
+## État du projet
+
+| Séance | Contenu | État |
+| --- | --- | --- |
+| S0 | Jeu MVC jouable en terminal et Pygame | ✅ |
+| S1 | Tests automatisés (pytest) | ✅ |
+| S2 | API HTTP, rendu navigateur, sphinx | ✅ |
+| S3 | CI GitHub, cartes vérifiées, Ruff, livraison | ✅ sauf la protection des branches (S3-05, à activer par l'admin) |
+| S4 | Ennemis, étoile, invincibilité | 🚧 kit commun installé, contributions en cours |
+
+## Liens utiles
+
+- Guide du cours : <https://davidbert.github.io/OutilsNumeriques/>
+- Énoncés : onglet **Issues** du dépôt
+- Exécutions de la CI : onglet **Actions**
+
+## Contributeurs
+
+Marie Portal · Eve · Justin Tropis · Chloé Mañas · Oscar Schuler Ruiz · Mattis Pivetta · Marius Rorive
