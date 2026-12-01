@@ -3,6 +3,7 @@
 | Symptôme | Cause | Solution |
 | --- | --- | --- |
 | `npm` ou `node` « n'est pas reconnu » | Node.js absent, ou terminal ouvert avant son installation | installer Node.js 22+, puis rouvrir le terminal (voir la commande ci-dessous) |
+| `npm` : « Impossible de charger le fichier … npm.ps1 … l'exécution de scripts est désactivée » | PowerShell lance `npm.ps1`, bloqué par Windows | taper **`npm.cmd`** à la place : `npm.cmd start -- --api http://127.0.0.1:8000` |
 | `{"error": … "Not Found"}` dans le navigateur | vous avez ouvert l'API (port 8000) | ouvrir **<http://127.0.0.1:8080/>** |
 | La page reste sur « Connecting » | l'API Python n'est pas lancée | lancer `uv run python -m gridworld.api_render …` dans un autre terminal |
 | Pas de sphinx | la carte n'a pas `"sphinx": true`, ou vous jouez en terminal ou Pygame | `--level levels/sphinx.json`, en mode navigateur |

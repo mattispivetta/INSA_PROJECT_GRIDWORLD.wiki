@@ -37,6 +37,8 @@ Il faut **deux terminaux ouverts en même temps**.
    npm start -- --api http://127.0.0.1:8000
    ```
 
+   Si PowerShell répond « l'exécution de scripts est désactivée », tapez `npm.cmd` au lieu de `npm`.
+
 3. Ouvrez **<http://127.0.0.1:8080/>** et laissez « API connection » vide.
 
 > ⚠️ N'ouvrez pas `http://127.0.0.1:8000/` : c'est l'API. Elle répond
