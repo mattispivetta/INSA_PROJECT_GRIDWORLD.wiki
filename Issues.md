@@ -52,7 +52,7 @@ Pages à compléter au fur et à mesure des PR. Vue d'ensemble : [[S4]].
 | [[S4-01]] | Partager le code des ennemis par héritage | ✅ code et tests, relecture à faire |
 | [[S4-02]] | Étoile et invincibilité temporaire | ✅ code et tests, relecture à faire |
 | [[S4-03]] | Créer les acteurs depuis la carte | 🚧 commencé, validation à écrire |
-| [[S4-04]] | Tours et rencontres | ✅ code et tests sur sa branche, PR à ouvrir |
+| [[S4-04]] | Tours et rencontres | ✅ code et tests, relecture à faire |
 | [[S4-05]] | Intégrer les acteurs au jeu | ❌ après S4-01 à S4-04 |
 
 ## S5 — Stratégie (prévue)

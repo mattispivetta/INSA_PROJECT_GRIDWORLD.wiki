@@ -36,7 +36,7 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | S1 | Tests automatisés (pytest) | ✅ |
 | S2 | API HTTP, rendu navigateur, sphinx | ✅ |
 | S3 | CI GitHub, cartes vérifiées, Ruff, livraison | ✅ sauf la protection des branches (S3-05, à activer par l'admin) |
-| S4 | Ennemis, étoile, invincibilité | 🚧 S4-01 fusionné, S4-02 fait, S4-03 commencé, S4-04 fait (PR à ouvrir) |
+| S4 | Ennemis, étoile, invincibilité | 🚧 S4-01, S4-02 et S4-04 dans `contribution`, S4-03 commencé, S4-05 à faire |
 | S5 | Stratégie : faire varier le comportement de robots | 📅 prévue ([[S5]]) |
 
 ## Liens utiles
