@@ -29,8 +29,8 @@ Pour vérifier que tout marche :
 uv run python -m pytest -q
 ```
 
-Tous les tests doivent passer, sans fenêtre, clavier, réseau ni Ollama. Sous Windows, le
-raccourci **`.\test`** fait la même chose (voir [[Tests et CI]]).
+Tous les tests doivent passer, sans fenêtre, clavier, réseau ni Ollama. Le raccourci
+**`.\test`** (Windows) ou **`./test.sh`** (macOS, Linux) fait la même chose (voir [[Tests et CI]]).
 
 ## Ajouter une dépendance
 

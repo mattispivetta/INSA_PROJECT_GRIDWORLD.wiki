@@ -8,24 +8,31 @@ uv run ruff check gridworld tests
 uv run python -m pytest -q
 ```
 
-### Raccourci Windows : `test`
+### Raccourci : la commande `test`
 
-À la racine du dépôt, le fichier `test.cmd` lance la même commande que
-`uv run python -m pytest -q` :
+À la racine du dépôt, deux petits scripts lancent `uv run python -m pytest -q` :
 
-```powershell
-.\test                               # toute la suite (dans PowerShell)
-.\test tests\test_s4_enemies.py      # un seul fichier
+| Système | Commande | Fichier |
+| --- | --- | --- |
+| Windows, PowerShell | `.\test` | `test.cmd` |
+| Windows, invite `cmd` | `test` | `test.cmd` |
+| macOS, Linux, Git Bash | `./test.sh` | `test.sh` |
+
+Les arguments sont transmis à pytest, et la commande marche depuis n'importe quel dossier :
+
+```sh
+.\test                               # toute la suite        (./test.sh)
+.\test tests\test_s4_enemies.py      # un seul fichier       (./test.sh tests/test_s4_enemies.py)
 .\test -k horizontal                 # les tests dont le nom contient « horizontal »
 ```
 
-Dans l'invite de commandes `cmd`, tapez simplement `test`. Les arguments sont transmis à
-pytest, et la commande marche depuis n'importe quel dossier.
+Le code de sortie est celui de pytest (0 si tout passe), comme avec la commande complète.
 
 > Pourquoi un `.cmd` et pas un `.ps1` ? Par défaut, Windows interdit l'exécution des
 > scripts PowerShell (« l'exécution de scripts est désactivée sur ce système ») ; un
-> fichier `.cmd` fonctionne sans changer ce réglage de sécurité. Sur macOS ou Linux,
-> utilisez directement `uv run python -m pytest -q`.
+> fichier `.cmd` fonctionne sans changer ce réglage de sécurité. Le fichier
+> `.gitattributes` garde les bonnes fins de ligne (CRLF pour `.cmd`, LF pour `.sh`) sur
+> toutes les machines.
 
 | Outil | Ce qu'il vérifie |
 | --- | --- |

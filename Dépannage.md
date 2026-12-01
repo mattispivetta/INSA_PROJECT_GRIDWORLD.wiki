@@ -11,7 +11,8 @@
 | Le terminal semble ignorer une touche | l'entrée attend **Entrée** | taper la touche puis Entrée |
 | `fatal: 'origin/…' does not appear to be a git repository` | erreur de syntaxe Git | `git push origin nom-de-branche` |
 | « l'exécution de scripts est désactivée sur ce système » | Windows bloque les scripts `.ps1` | utiliser `.\test` (fichier `test.cmd`), qui n'est pas concerné |
-| `.\test` : « n'est pas reconnu » | `test.cmd` absent de votre branche, ou terminal hors du dépôt | `git pull` sur `contribution`, ou `uv run python -m pytest -q` |
+| `.\test` ou `./test.sh` : « n'est pas reconnu » / « not found » | branche créée avant l'ajout des scripts, ou terminal hors du dépôt | `git switch contribution`, `git pull`, puis `git merge contribution` dans votre branche ; ou `uv run python -m pytest -q` |
+| `./test.sh` : « Permission denied » | le fichier a perdu son droit d'exécution | `chmod +x test.sh`, ou `sh test.sh` |
 | `LevelError` au lancement | carte invalide (largeur, symbole, départ ou sortie) | lire le message et corriger le JSON |
 
 Pour recharger le PATH dans un terminal PowerShell déjà ouvert, après avoir installé Node.js :
