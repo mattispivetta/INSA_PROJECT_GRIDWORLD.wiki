@@ -41,7 +41,7 @@ l'onglet *Issues* du dépôt.
 | [[S3-03]] | Vérifier automatiquement toutes les cartes | ✅ |
 | [[S3-04]] | Repérer des erreurs avec Ruff | ✅ code, 🔶 liens de démo |
 | [[S3-05]] | Exiger une CI verte et une approbation | ❌ à activer par l'admin |
-| [[S3-06]] | Livrer une archive du commit vérifié | ✅ code, 🔶 première livraison |
+| [[S3-06]] | Livrer une archive du commit vérifié | ✅ |
 
 ## S4 — Héritage et protocoles (en cours)
 
