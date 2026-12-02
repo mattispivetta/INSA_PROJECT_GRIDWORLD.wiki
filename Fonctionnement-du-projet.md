@@ -191,9 +191,8 @@ Sur une carte avec `"sphinx": true`, le sphinx se tient **sur la sortie** (`Leve
   les messages.
 
 En terminal et Pygame, aucun sphinx n'est créé côté moteur (`engine.sphinx` reste `None`) :
-on gagne simplement en entrant sur la sortie. Pygame dessine le sphinx (un `S` doré) ; le
-terminal affiche `?`, car son rendu (`BashRender`) ne connaît que le joueur `P`.
-Détails : [[Sphinx]].
+on gagne simplement en entrant sur la sortie. Le sphinx est quand même dessiné sur la
+sortie : un `S` doré dans Pygame, un `S` dans le terminal. Détails : [[Sphinx]].
 
 ## 7. Les cartes et leurs scénarios
 
