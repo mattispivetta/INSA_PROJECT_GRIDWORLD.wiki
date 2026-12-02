@@ -53,14 +53,20 @@ Vues 2D/3D, grille et zoom se changent dans la page sans consommer de tour.
 | N0 | `levels/n0.json` | carte de départ |
 | Sphinx | `levels/sphinx.json` | un sphinx garde la sortie |
 | N1 | `levels/chapter1/n1.json` | petit labyrinthe (S3-03) |
+| 2-1 | `levels/chapter2/n1.json` | le serpent : un couloir en S, pour commencer |
+| 2-2 | `levels/chapter2/n2.json` | les quatre salles : la sortie est derrière un mur |
+| 2-3 | `levels/chapter2/n3.json` | le labyrinthe : cinq fausses pistes |
+| 2-4 | `levels/chapter2/n4.json` | la spirale : la sortie est au centre |
+| 2-5 | `levels/chapter2/n5.json` | la finale : grand labyrinthe gardé par le sphinx |
 
 Pour changer de carte dans le navigateur : arrêtez l'API (Ctrl+C), relancez-la
 avec un autre `--level`, laissez `npm start` tourner et rechargez la page.
 
 ## Le sphinx
 
-Le sphinx n'apparaît que sur une carte qui contient `"sphinx": true`, et seulement
-en mode navigateur. Sans LLM, choisissez le verdict au lancement :
+Le sphinx garde la sortie des cartes qui contiennent `"sphinx": true` (`sphinx.json`
+et 2-5). Il ne pose son énigme **qu'en mode navigateur** : en terminal et Pygame, on
+gagne simplement en entrant sur la sortie. Sans LLM, choisissez le verdict au lancement :
 
 ```sh
 uv run python -m gridworld.api_render --level levels/sphinx.json --fake-sphinx rejected

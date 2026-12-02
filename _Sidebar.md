@@ -11,6 +11,7 @@
 
 **Comprendre le code**
 
+- **[[Fonctionnement du projet]]**
 - [[Architecture]]
 - [[Sphinx]]
 - [[Tests et CI]]

@@ -3,6 +3,9 @@
 Le projet suit le modèle **MVC** : chaque composant a une seule responsabilité, et
 ils communiquent par des interfaces (`gridworld/contracts.py`).
 
+> Pour suivre une partie pas à pas (lancement, boucle, règles, navigateur, sphinx),
+> voir [[Fonctionnement du projet]].
+
 ```text
 touche → InputSource → Controller → action → Engine.apply_action()
                                               ↓

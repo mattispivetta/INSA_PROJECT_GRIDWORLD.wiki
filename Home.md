@@ -21,6 +21,7 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | Comprendre une issue précise (S0 à S4, S5 à venir) | [[Issues]] |
 | Installer le projet sur mon PC | [[Installation]] |
 | Jouer (terminal, Pygame, navigateur) | [[Jouer]] |
+| **Comprendre comment le jeu fonctionne, du lancement à l'écran** | **[[Fonctionnement du projet]]** |
 | Comprendre comment le code est organisé | [[Architecture]] |
 | Comprendre le sphinx et le LLM | [[Sphinx]] |
 | Lancer les tests et comprendre la CI | [[Tests et CI]] |
