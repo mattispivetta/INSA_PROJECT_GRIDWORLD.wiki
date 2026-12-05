@@ -58,6 +58,7 @@ Vues 2D/3D, grille et zoom se changent dans la page sans consommer de tour.
 | 2-3 | `levels/chapter2/n3.json` | le labyrinthe : cinq fausses pistes |
 | 2-4 | `levels/chapter2/n4.json` | la spirale : la sortie est au centre |
 | 2-5 | `levels/chapter2/n5.json` | la finale : grand labyrinthe gardé par le sphinx |
+| S4 | `levels/s4-room.json` | ennemis H, V, C et une étoile qui rend invincible ([[S4-05]]) |
 
 Pour changer de carte dans le navigateur : arrêtez l'API (Ctrl+C), relancez-la
 avec un autre `--level`, laissez `npm start` tourner et rechargez la page.

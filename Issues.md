@@ -51,9 +51,9 @@ Pages à compléter au fur et à mesure des PR. Vue d'ensemble : [[S4]].
 | --- | --- | --- | --- |
 | [[S4-01]] | Partager le code des ennemis par héritage | [#26](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/26) | ✅ code et tests, relecture à faire |
 | [[S4-02]] | Étoile et invincibilité temporaire | [#27](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/27) | ✅ code et tests, relecture à faire |
-| [[S4-03]] | Créer les acteurs depuis la carte | [#28](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/28) | 🚧 commencé, validation à écrire |
+| [[S4-03]] | Créer les acteurs depuis la carte | [#28](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/28) | ✅ code et tests, relecture à faire |
 | [[S4-04]] | Tours et rencontres | [#29](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/29) | ✅ code et tests, relecture à faire |
-| [[S4-05]] | Intégrer les acteurs au jeu | [#30](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/30) | ❌ après S4-01 à S4-04 |
+| [[S4-05]] | Intégrer les acteurs au jeu | [#30](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/issues/30) | ✅ code et tests, relecture à faire |
 
 ## S5 — Stratégie (prévue)
 

@@ -90,12 +90,16 @@ sequenceDiagram
 
 1. Action qui n'existe pas → `ValueError` : c'est un bug dans le code, pas une erreur du joueur.
 2. `quit` → `running = False` : la boucle s'arrête.
-3. Partie gagnée, ou dialogue du sphinx ouvert → l'action est **ignorée**.
+3. Partie gagnée ou perdue, ou dialogue du sphinx ouvert → l'action est **ignorée**.
 4. Déplacement : on calcule la case visée.
    - Sphinx présent et case visée = sortie → le **dialogue s'ouvre**, le joueur reste sur place.
    - Case praticable → le joueur s'y déplace. Mur → il reste sur place.
 5. `turn += 1`, **même contre un mur, même pour `wait`**.
-6. Joueur sur la sortie → `status = "won"`, `message = "Victory!"`.
+6. Si le joueur est entré sur une nouvelle case : il ramasse l'étoile qui s'y trouve (S4).
+7. Joueur sur la sortie → `status = "won"`, `message = "Victory!"`, et l'action s'arrête.
+8. Sinon, **une phase des acteurs** (S4) : chaque ennemi et chaque étoile joue une fois.
+   Un ennemi qui touche le joueur sans protection → `status = "lost"`, `message = "Game over!"`.
+   Sur une carte sans acteurs, cette phase ne fait rien.
 
 Exemple sur `levels/n0.json` (départ en `(1, 1)`, mur en `(3, 1)`) :
 
@@ -240,9 +244,11 @@ S4 ajoute des **acteurs** qui jouent après le joueur : ennemis `H` (horizontal)
 | Système de tours | fait jouer chaque acteur, gère les contacts (défaite ou ennemi éliminé) | [[S4-04]] |
 | Intégration | branche tout ça dans `Engine` et `Level` | [[S4-05]] |
 
-Aujourd'hui, ces modules sont **écrits et testés séparément**, mais le jeu ne les utilise
-pas encore : c'est [[S4-05]] qui les branchera. Après chaque action acceptée du joueur, le
-moteur ramassera l'étoile éventuelle, fera jouer les acteurs, puis comptera le tour.
+Depuis [[S4-05]], le jeu les utilise : `Engine` crée les acteurs listés dans la carte, puis,
+après chaque action acceptée du joueur, ramasse l'étoile éventuelle et fait jouer les
+acteurs (règles 6 à 8 ci-dessus). L'état ajoute les acteurs dans `entities` et
+`extras["invincible_turns"]` pendant l'invincibilité. Pour essayer :
+`uv run python -m gridworld --level levels/s4-room.json`.
 
 ## Où modifier quoi
 
