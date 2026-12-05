@@ -1,7 +1,7 @@
 # Comment fonctionne le projet
 
 Cette page raconte **ce qui se passe quand on joue**, de la commande tapée jusqu'à
-l'image à l'écran. Pour la liste des fichiers et de leurs rôles, voir [[Architecture]] ;
+l'image à l'écran. Pour la liste des fichiers et de leurs rôles, voir [[Fichiers du projet]] ;
 pour les commandes, voir [[Jouer]].
 
 ## En une phrase

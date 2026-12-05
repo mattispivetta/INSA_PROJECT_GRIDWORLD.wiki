@@ -22,13 +22,14 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | Installer le projet sur mon PC | [[Installation]] |
 | Jouer (terminal, Pygame, navigateur) | [[Jouer]] |
 | **Comprendre comment le jeu fonctionne, du lancement à l'écran** | **[[Fonctionnement du projet]]** |
+| Savoir à quoi sert chaque fichier du dépôt | [[Fichiers du projet]] |
 | Comprendre comment le code est organisé | [[Architecture]] |
 | Comprendre le sphinx et le LLM | [[Sphinx]] |
 | Lancer les tests et comprendre la CI | [[Tests et CI]] |
 | Récupérer une version livrée | [[Livraison]] |
 | Travailler sur S4 (ennemis, étoile) | [[S4]] |
 | Une commande ne marche pas | [[Dépannage]] |
-| **Réviser le projet avec un QCM interactif** (48 questions corrigées) | **[QCM Gridworld](https://claude.ai/artifact/THAKCzxheU6bGJr1Tb8sd7)** |
+| **Réviser le projet avec un QCM interactif** (64 questions corrigées, avec liens vers le code) | **[QCM Gridworld](https://claude.ai/artifact/THAKCzxheU6bGJr1Tb8sd7)** |
 
 > Le QCM est une page privée : si le lien ne s'ouvre pas, demande à Marius de te la partager.
 
