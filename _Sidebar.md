@@ -18,7 +18,7 @@
 - [[Tests et CI]]
 - [[Livraison]]
 - [[S4]]
-- [QCM Gridworld](https://claude.ai/artifact/THAKCzxheU6bGJr1Tb8sd7) : réviser
+- [QCM Gridworld](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/blob/contribution/docs/qcm/qcm-gridworld.html) : réviser
 
 **Issues** ([[toutes|Issues]])
 
