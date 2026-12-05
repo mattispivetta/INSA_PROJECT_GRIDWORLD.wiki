@@ -29,9 +29,9 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | Récupérer une version livrée | [[Livraison]] |
 | Travailler sur S4 (ennemis, étoile) | [[S4]] |
 | Une commande ne marche pas | [[Dépannage]] |
-| **Réviser le projet avec un QCM interactif** (506 questions techniques corrigées, dont une centaine sur GitHub ; mode examen blanc ; liens vers le code) | **[QCM Gridworld](https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/blob/contribution/docs/qcm/qcm-gridworld.html)** |
+| **Réviser le projet avec un QCM interactif** (506 questions techniques corrigées, dont une centaine sur GitHub ; mode examen blanc ; liens vers le code) | **[QCM Gridworld](https://htmlpreview.github.io/?https://github.com/mattispivetta/INSA_PROJECT_GRIDWORLD/blob/contribution/docs/qcm/qcm-gridworld.html)** |
 
-> Le QCM est un fichier HTML du dépôt (`docs/qcm/`) : clique sur « Download raw file », puis double-clique sur le fichier pour l'ouvrir dans ton navigateur. Tant que la PR n'est pas fusionnée, il est sur la branche `marius/qcm-revision`.
+> Le lien ouvre le QCM dans le navigateur. Pour l'avoir hors ligne : sur GitHub, ouvre `docs/qcm/qcm-gridworld.html`, clique sur « Download raw file », puis double-clique sur le fichier.
 
 ## État du projet
 
