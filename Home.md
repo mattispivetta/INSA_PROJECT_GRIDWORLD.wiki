@@ -29,7 +29,7 @@ se joue dans un terminal, dans une fenêtre Pygame ou dans un navigateur, où un
 | Récupérer une version livrée | [[Livraison]] |
 | Travailler sur S4 (ennemis, étoile) | [[S4]] |
 | Une commande ne marche pas | [[Dépannage]] |
-| **Réviser le projet avec un QCM interactif** (64 questions corrigées, avec liens vers le code) | **[QCM Gridworld](https://claude.ai/artifact/THAKCzxheU6bGJr1Tb8sd7)** |
+| **Réviser le projet avec un QCM interactif** (508 questions corrigées, mode examen blanc, liens vers le code) | **[QCM Gridworld](https://claude.ai/artifact/THAKCzxheU6bGJr1Tb8sd7)** |
 
 > Le QCM est une page privée : si le lien ne s'ouvre pas, demande à Marius de te la partager.
 
